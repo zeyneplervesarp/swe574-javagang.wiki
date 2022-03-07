@@ -1,7 +1,7 @@
 # Week 1 // 28th February
 
 * Reviewed GitLab features, decided to go with GitHub.
-* Created a common repository (https://github.com/zynpgltkn/swe574-javagang/)
+* Created a common repository (https://github.com/zeyneplervesarp/swe574-javagang)
 * Added collaborators
 * Established branch rules: There will be one protected main branch.
 * Added protection rule to the main branch: A pull request must be reviewed by two other collaborators in order to be approved.
