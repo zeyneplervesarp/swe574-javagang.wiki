@@ -1,6 +1,7 @@
 Welcome to the swe574-javagang wiki!
 
-Who we are: 
+## Who we are: 
+
 [Zeynep Deniz Yılmaz](https://github.com/ZeynepDYilmaz)
 
 [Zeynep Ece Sarıoğlu](https://github.com/ecesari)
@@ -10,7 +11,7 @@ Who we are:
 [Sarp Güney Başaraner](https://github.com/sgbasaraner)
 
 
-Here are our policies: [Policies](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Policies)
+Here are our policies: ## [Policies](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Policies)
 
-We take notes of our meetings here: [Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
+We take notes of our meetings here: ## [Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
 
