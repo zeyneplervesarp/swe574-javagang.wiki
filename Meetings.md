@@ -11,7 +11,9 @@
 # Week 2 // 7th March
 
 * Reviewed if we have a bug, decided on the issues we might have to open
-* Physical location or Zoom can be chosen. Application deadlines are important. For example: If service is in zoom, application until 30 mins before can be done. There is a time for service, deadline time for application, and a deadline time for editing.
+* Physical location or Zoom can be chosen. 
+* Application deadlines are important. For example: If service is in zoom, application until 30 mins before can be done. There is a time for service, deadline time for application, and a deadline time for editing.
+* Application deadline: "apply by this date and time"
 * Terms and labels must be listed. 
 * There should be events (meetups). Might be separated to small tasks. Creating class & db tables, adding UI/UX, adding tests. 
 * Adding required Issues.
@@ -23,3 +25,6 @@
 * Activities should have W3C Stream standards linked here: https://www.w3.org/TR/activitystreams-core/ 
 * History from Admins point of view: Look at the entire system, how many services are there, how many taken, login events of users. 
 * Admins should look at the content and make them invisible / inactive. Users can flag each others services/events as not appropriate. For example more than 5 flags can drop to admins inbox. 
+* Search must be better 
+* Recommendations. New users / old users history. Not according to users picked interests, but according to users behavior.
+* Featured services. Admin will go through services, pick something, and feature services. 
