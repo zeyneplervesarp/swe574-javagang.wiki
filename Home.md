@@ -10,8 +10,11 @@ Welcome to the swe574-javagang wiki!
 
 [Sarp Güney Başaraner](https://github.com/sgbasaraner)
 
+## Our Policies
 
-Here are our policies: ## [Policies](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Policies)
+[Policies](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Policies)
 
-We take notes of our meetings here: ## [Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
+## Our Meeting Notes
+
+[Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
 
