@@ -15,8 +15,11 @@
 * Terms and labels must be listed. 
 * There should be events (meetups). Might be separated to small tasks. Creating class & db tables, adding UI/UX, adding tests. 
 * Adding required Issues.
-* Editing: Editing and updating things should have a deadline so you don't confuse people already applied. Deadline can be used for both sides. _**When you change something others need to be notified. **_ . There needs to be a communication between service provider / service taker.
+* Editing: Editing and updating things should have a deadline so you don't confuse people already applied. Deadline can be used for both sides. _**When you change something others need to be notified. **_ . There needs to be a communication between service provider / service taker. Editing will not be done before 24 hours. Can be edited through admin panel? 
 * Notifications need to work 
-* Time and location need to work 
+* Time and location need to work. Peoples locations may not be the ones chosen in their profile, they may want to pick the location they're traveling. (can be also picked from their current geolocation).  
 * There needs to be history of activities.  
 * History from Users point of view: Follow activity, who added a service, who took a service (among the people you follow), activities like we see on facebook/twitter. 
+* Activities should have W3C Stream standards linked here: https://www.w3.org/TR/activitystreams-core/ 
+* History from Admins point of view: Look at the entire system, how many services are there, how many taken, login events of users. 
+* Admins should look at the content and make them invisible / inactive. Users can flag each others services/events as not appropriate. For example more than 5 flags can drop to admins inbox. 
