@@ -1,4 +1,4 @@
-### Requirements
+# Requirements
 
 ## Registration and Authentication
 	1. The users can sign-up to the system
