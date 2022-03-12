@@ -53,7 +53,7 @@
 	11. Services must display a location information
 	12. Services shall have a map to display the location
 	13. Services can be flagged by users to be reviewed
-       14. _** Users shall enter physical location or Zoom link when creating services.**_
+        14. **Users shall enter physical location or Zoom link when creating services.**
 ## Request
 	1. Users can request a service if they have available credits
 	2. Requests shall be displayed by the service creator
