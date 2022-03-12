@@ -1,5 +1,3 @@
-# Requirements
-
 ## Registration and Authentication
 	1. The users can sign-up to the system
 	2. To sign-up the user must enter their name and password
@@ -53,7 +51,10 @@
 	11. Services must display a location information
 	12. Services shall have a map to display the location
 	13. Services can be flagged by users to be reviewed
-        
+	14. Users shall enter physical location or Zoom link when creating services. **
+	15. Users can flag other services as not appropriate **
+	16. If a service is flagged by more than 5 users, the service shall be reviewed by an admin. **
+
 ## Request
 	1. Users can request a service if they have available credits
 	2. Requests shall be displayed by the service creator
@@ -87,6 +88,7 @@
 	7. The system should make recommendations to the users based on the past events that they have participated
 	8. Events must display the location of an event
 	9. Events do not have any approval system
+	10. Users can flag other events as not appropriate **
 ## Homepage and Feed
 	1. Homepage should contain a link to user page and a feed
 	2. If the user is signed-in the feed displays the events and services created by the users that they follow
@@ -104,3 +106,39 @@
 	5. The system shall be in English
 	6. The system should be accessible on web
 	7. The system should be deployed on cloud
+
+## Deadlines
+	1. If a service is on zoom, application can be done until 30 minutes before the service start time.
+	2. Users shall enter an "application deadline" while creating services. Such as "Apply by this date and time"
+	3. The service creator shall not edit the service if 24 hours is left to until the service  starts.
+
+## Editing Services
+	1. The system shall notify the applicant users when the creator changes something in the service.
+	2. Admins shall be able to edit services.
+	3. Admins shall be able to edit events.
+	4. Admins shall be able to delete services.
+	5. Admins shall be able to delete events.
+
+## Search for services
+	1. Users can search for services by entering location they're traveling to in the near future.
+
+## History of activities
+	1. Users shall see activities of the users they follow.
+	2. Users shall see if the users they follow are attending to a service.
+	3. Users shall see if the users they follow are attending to an event.
+	4. Users shall see if the users they follow are creating  a service.
+	5. Users shall see if the users they follow are creating an event.
+	6. Users shall see if the users they follow have started following another user.
+	7. Admins shall  see activities of all the users in the system.
+	8. Admins shall see when users are attending to a service.
+	9. Admins shall see if the users are attending to an event.
+	10. Admins shall see if the users are creating  a service.
+	11. Admins shall see if the users are creating an event.
+	12. Admins shall see every successfull user login.
+	13. Admins shall see every unsuccessful user login.
+	
+## Content Management
+	1. Admins shall go through newly created services and pick any of them to be featured in the homepage.
+	
+	
+	
