@@ -16,6 +16,8 @@ Welcome to the swe574-javagang wiki!
 
 ## Common Terms of This Project
 
+[Common Terms](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Common-Terms)
+
 ## Requirements
 
 [Requirements](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Requirements)
