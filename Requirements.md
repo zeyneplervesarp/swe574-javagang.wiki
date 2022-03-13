@@ -11,33 +11,34 @@
 10. Users shall receive an error when making an unauthorized request
 
 ## Users and Authorization
-	1. To sign-up the user must enter their name, password, location and a small biography
-	2. The system has different types of users
-	3. These users have different privileges
-	4. The system has admin roles
-	5. Users can display their own profiles
-	6. Users can view other users’ profiles
-	7. Users can create new services
-	8. Users can request to join services
-	9. Users shall display the requests made to their services
-	10. Users shall receive notifications
-	11. Users can follow other registered users
-	12. Users can be followed by other registered users
-	13. Notifications shall be sent to the followed user when a user follows them
-	14. Users can spend their credits
-	15. Users shall receive notifications
-	16. Users can follow other registered users
-	17. Users can be followed by other registered users
-	18. Notifications shall be sent to the followed user when a user follows them
-	19. Users can gain new credits
-	20. Users shall display all notifications they have received
-	21. Users can upload a profile picture
-	22. The users can block other users from following them
-	23. Users can message other users
-	24. Admins can review complaints
-	25. Admins can remove offerings and users
-	26. Users can flag services
-	27. Guests shall view services
+1. To sign-up the user must enter their name, password, location and a small biography
+2. The system has different types of users
+3. These users have different privileges
+4. The system has admin roles
+5. Users can display their own profiles
+6. Users can view other users’ profiles
+7. Users can create new services
+8. Users can request to join services
+9. Users shall display the requests made to their services
+10. Users shall receive notifications
+11. Users can follow other registered users
+12. Users can be followed by other registered users
+13. Notifications shall be sent to the followed user when a user follows them
+14. Users can spend their credits
+15. Users shall receive notifications
+16. Users can follow other registered users
+17. Users can be followed by other registered users
+18. Notifications shall be sent to the followed user when a user follows them
+19. Users can gain new credits
+20. Users shall display all notifications they have received
+21. Users can upload a profile picture
+22. The users can block other users from following them
+23. Users can message other users
+24. Admins can review complaints
+25. Admins can remove offerings and users
+26. Users can flag services
+27. Guests shall view services
+
 ## Services
 	1. Services shall belong to a single user
 	2. Services can be offered by users only
