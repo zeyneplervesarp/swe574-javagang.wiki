@@ -1,14 +1,15 @@
 ## Registration and Authentication
-	1. The users can sign-up to the system
-	2. To sign-up the user must enter their name and password
-	3. Users can upload a profile picture
-	4. To sign-up the user must enter their name, password, location and a small biography
-	5. Users shall be able to choose from a predefined list of tags while registering
-	6. Users shall view the location that they have chosen on the map while registering
-	7. Users shall display profile information if authorized
-	8. Users shall display detailed service information if authorized
-	9. Users shall display filtered and sorted service information if authorized
-	10. Users shall receive an error when making an unauthorized request
+1. The users can sign-up to the system
+2. To sign-up the user must enter their name and password
+3. Users can upload a profile picture
+4. To sign-up the user must enter their name, password, location and a small biography
+5. Users shall be able to choose from a predefined list of tags while registering
+6. Users shall view the location that they have chosen on the map while registering
+7. Users shall display profile information if authorized
+8. Users shall display detailed service information if authorized
+9. Users shall display filtered and sorted service information if authorized
+10. Users shall receive an error when making an unauthorized request
+
 ## Users and Authorization
 	1. To sign-up the user must enter their name, password, location and a small biography
 	2. The system has different types of users
