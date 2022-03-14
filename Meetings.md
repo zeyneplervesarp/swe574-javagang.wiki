@@ -36,4 +36,16 @@
 * We went through our pull requests and merged to develop
 * Done Sprint planning
 * Checked one of our teammates' nom install error.
+*** @uskudarli hoca has visited us and shared some info to think about; 
+* This midterm we are working on "Community fostering"
+* The essence of community fostering is , activity streaming, individuality, being able to put oneself out there as an identity. Enriching profiles in order to customize and personalize, one needs to be able to make a statement. 
+* User needs to be seen, presented, can see other people.
+* Uskudarlı hoca then focused on search mechanism. Even when searching, our individual qualities need to be taken into account. 
+* For example; when searching for a service, the sorting mechanism must be thought about. If the system puts a lot of newbie services in first order, experienced people may not like it. If the system puts a lot of experienced peoples services in the first order, the newbie people will not be seen and we cannot foster the community.  There needs to be a **_balance_**. 
+* We then talked about the mechanisms in wikipedia, how anyone can write / edit anything but there are still rules to things you can do in order to prevent you from abusing the system. 
+* Uskudarli hoca also gave an example of a p2p music sharing platform and how the platform tried to handle leeches and seeders to establish balance. 
+* Uskudarli hoca also gave the example of ekşisözlük users and a newbie needing to be able to put 10 entries and they need to be approved by experienced users in order for the newbies to persist in the system.
+* Food for thought, something to think about. 
+* Maybe suggestions inside search results.
+
 
