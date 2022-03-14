@@ -29,7 +29,7 @@
 * Recommendations. New users / old users history. Not according to users picked interests, but according to users behavior.
 * Featured services. Admin will go through services, pick something, and feature services. 
 
-# Week 2 // 14th March
+# Week 3 // 14th March
 
 * We went through the requirements list, added new requirements, marked the requirements we need to finish
 * We discussed more requirements to add, such as "Search, Recommendation and Rating" 
