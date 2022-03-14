@@ -5,7 +5,7 @@
 2. The backend shall be a REST api
 3. The frontend shall be a web application
 4. Frontend shall consume the api
-5. The system shall be in English
+5. The system shall be in English and 
 6. The system shall be accessible on web
 7. The system shall be deployed on cloud
 8. Geolocation shall be used for the location information.
@@ -200,7 +200,7 @@
 151. Admins shall go through newly created services and pick one of them every week.
 152. This service shall be displayed as "featured" at the home page.
 
-## Admin Dashboard
+### Admin Dashboard
 153. Admins shall  see activities of all the users in the system.
 154. Admins shall see when users are attending to a service.
 155. Admins shall see if the users are attending to an event.
