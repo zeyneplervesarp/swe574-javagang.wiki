@@ -28,3 +28,12 @@
 * Search must be better 
 * Recommendations. New users / old users history. Not according to users picked interests, but according to users behavior.
 * Featured services. Admin will go through services, pick something, and feature services. 
+
+# Week 2 // 14th March
+
+* We went through the requirements list, added new requirements, marked the requirements we need to finish
+* We discussed more requirements to add, such as "Search, Recommendation and Rating" 
+* We went through our pull requests and merged to develop
+* Done Sprint planning
+* Checked one of our teammates' nom install error.
+
