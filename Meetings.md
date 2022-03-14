@@ -45,7 +45,6 @@
 * We then talked about the mechanisms in wikipedia, how anyone can write / edit anything but there are still rules to things you can do in order to prevent you from abusing the system. 
 * Uskudarli hoca also gave an example of a p2p music sharing platform and how the platform tried to handle leeches and seeders to establish balance. 
 * Uskudarli hoca also gave the example of ekşisözlük users and a newbie needing to be able to put 10 entries and they need to be approved by experienced users in order for the newbies to persist in the system.
-* Food for thought, something to think about. 
 * Maybe suggestions inside search results.
 
 
