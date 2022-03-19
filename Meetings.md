@@ -36,8 +36,8 @@
 * We went through our pull requests and merged to develop
 * Done Sprint planning
 * Checked one of our teammates' nom install error.
-*** @uskudarli hoca has visited us and shared some info to think about; 
-* This midterm we are working on "Community fostering"
+* @uskudarli hoca has visited us and shared some info to think about; 
+* This term we are working on "Community fostering"
 * The essence of community fostering is , activity streaming, individuality, being able to put oneself out there as an identity. Enriching profiles in order to customize and personalize, one needs to be able to make a statement. 
 * User needs to be seen, presented, can see other people.
 * Uskudarlı hoca then focused on search mechanism. Even when searching, our individual qualities need to be taken into account. 
