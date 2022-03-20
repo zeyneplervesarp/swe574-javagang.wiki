@@ -32,7 +32,7 @@
 24. If the user is signed-in the feed displays the events and services created by the users that they follow. *
 25. There shall be a "featured" section that contains the selected service by the admin for that week. *
 26. If a guest enters the system they see a list of services
-27. If a guest enters the system they see a list of events * 
+27. If a guest enters the system they see a list of events *
 28. New Tag page shall be accessible for members from the home page.
 
 ## Security
@@ -81,12 +81,12 @@
 66. Applying for a service shall put credits of requester on hold depending on the duration of the service that was offered.
 68. Consuming a service decreases the users' time credits depending on the duration of the service that was consumed
 69. Providing a service increases the users' time credits depending on the duration of the service that was offered
-70. There is an upper limit of the user time credits 
-71. There is a lower limit of the user time credits. 
+70. There is an upper limit of the user time credits
+71. There is a lower limit of the user time credits.
 72. The users cannot offer any services when they reach the upper limit of their time credits
 73. The users cannot consume any services when they reach the lower limit of their time credits
 74. Time credits shall be displayed on the user’s own profile page
-75. Time credits shall be on hold when a user apply to a service. 
+75. Time credits shall be on hold when a user apply to a service.
 76. Members who have more than 100 time credits shall not be able to open a new service or give a service.
 
 ### Reputation *
@@ -126,7 +126,7 @@
 110. Services shall have a map to display the location
 111. Users shall enter physical location or Zoom link when creating services. *
 112. Users can search for services by entering any location. *
-113. Rating 
+113. Rating
 114. Service filtering shall be from a single page. *
 
 ### Editing Services *
@@ -145,9 +145,9 @@
 135. Users shall be able to create events.
 136. The users shall be able to participate in events.
 137. Members shall not lose/gain time credits by creating/joining an event.
-138. There shall be no limit to the number of people joining an event. 
+138. There shall be no limit to the number of people joining an event.
 139. When creating an event, the member shall be asked to enter the name of the event, a short description, select tags, enter a location,
-         and the day and time.
+     and the day and time.
 142. The system shall display the event information.
 143. The system shall display the guests of an event on the event information page.
 146. The system should make recommendations to the users based on the past events that they have participated
@@ -180,13 +180,28 @@
 
 ## User Schedule *
 164. User history page shall be accessible from the profile page.
-165. Users shall see their activity 
+165. Users shall see their activity
 166. Users shall see activities of the users they follow.
 167. Users shall see if the users they follow are attending to a service.
 168. Users shall see if the users they follow are attending to an event.
 169. Users shall see if the users they follow are creating  a service.
 170. Users shall see if the users they follow are creating an event.
 171. Users shall see if the users they follow have started following another user.
-	
-## Search
+
+## Search *
 172. Service filtering shall be from a single page. *
+173. The system shall output personalized search results for each user. 
+174. The system shall personalize search results according to the follow list, tags, events they have attended to. 
+
+## Activity Logging *
+175. The System shall log activity when a user follow another user.
+176. The System shall log activity when a user applies for a service.
+177. The System shall log activity when a user attends an event.
+178. The System shall log activity when a user is accepted to take a service. 
+179. The System shall log activity when a user logs in successfully.
+180. The System shall log activity when a user attempts to log in unsuccessfully.
+
+## Recommendation *
+181. The System shall show brand new users recommendations based on other users' activities that they follow. 
+182. The System shall show recommendations based on the users behaviour.
+
