@@ -18,6 +18,10 @@ Welcome to the swe574-javagang wiki!
 
 [Common Terms](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Common-Terms)
 
+## Research Topics
+
+[Research Topics](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Research-Topics)
+
 ## Requirements
 
 [Requirements](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Requirements)
