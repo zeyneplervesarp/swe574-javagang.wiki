@@ -9,9 +9,9 @@ Your Facebook activity that may influence your search results includes what your
 
 
 ### Activity Stream Format Example
-`{`
-  `"@context": "https://www.w3.org/ns/activitystreams",`
-  `"summary": "A note",`
-  `"type": "Note",`
-  `"content": "My dog has fleas."`
-`}`
+> {
+>   "@context": "https://www.w3.org/ns/activitystreams",
+>   "summary": "A note",
+>   "type": "Note",
+>   "content": "My dog has fleas."
+> }
