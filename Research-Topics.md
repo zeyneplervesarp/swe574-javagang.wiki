@@ -15,9 +15,10 @@ Your Facebook activity that may influence your search results includes what your
 ### Activity Stream Format Example
 
 <img width="551" alt="Screen Shot 2022-03-20 at 19 41 24" src="https://user-images.githubusercontent.com/25938915/159172956-27c14626-3db8-4f8d-bf20-13ad8baafa09.png">
+
 [[Ref]](https://en.wikipedia.org/wiki/Activity_Streams_(format))
 
-**
+***
 
 ### Social Network Analysis 
 
