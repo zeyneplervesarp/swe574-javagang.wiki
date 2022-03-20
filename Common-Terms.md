@@ -31,6 +31,3 @@ if a service has lasted an hour, the receiver loses 1 time credit, and the offer
 **service**: A meeting that is offered by a user, that can be applied by other users, paid by time currency. The user offers their services, teaching what they know in order to gain time credits.
 
 
-### Social Search
-The idea behind social search is that instead of ranking search results purely based on semantic relevance between a query and the results, a social search system also takes into account social relationships between the results and the searcher. The social relationships could be in various forms. For example, in LinkedIn people search engine, the social relationships include social connections between searcher and each result, whether or not they are in the same industries, work for the same companies, belong the same social groups, and go the same schools, etc. [[Ref]](https://en.wikipedia.org/wiki/Social_search)
-
