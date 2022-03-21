@@ -12,8 +12,8 @@
 
 ## Tags
 9. There shall be tags that will be attached to a user's skills or interests, as well as to services and events.
-10. If a user cannot find a tag, they shall be able to create a new one. *
-11. There shall be some illegal tags (about hate, racism, self-harm, etc). - keyword list *
+10. If a user cannot find a tag, they shall be able to create a new one. 
+11. There shall be some illegal tags (about hate, racism, self-harm, etc). - keyword list.
 
 ## Registration and Authentication
 12. The users can sign up to the system
@@ -28,7 +28,7 @@
 
 ## Homepage and Feed
 22. Homepage shall contain a link to user page.
-23. The system shall display the home page after login. *
+23. The system shall display the home page after login.
 24. If the user is signed-in the feed displays the events and services created by the users that they follow. *
 25. There shall be a "featured" section that contains the selected service by the admin for that week. *
 26. If a guest enters the system they see a list of services
@@ -42,8 +42,8 @@
 
 ## Users and Authorization
 31. To sign up the user must enter their name, password, location and a small biography.
-32. The system has different types of users: members and admins. *
-33. These users shall have different privileges *
+32. The system has different types of users: members and admins.
+33. These users shall have different privileges. 
 34. Users shall display their own profiles
 35. Users shall view other users’ profiles
 36. Users shall create new services
@@ -61,7 +61,7 @@
 ### Notifications
 49. There shall be a notification window accessible from the navigation bar.
 50. Users shall display all notifications they have received.
-51. The users shall see the notification and the date sent in the notifications window. *
+51. The users shall see the notification and the date sent in the notifications window. 
 52. The unread notifications shall be marked with bold text.
 53. the read notifications shall be marked with gray, faint text.
 54. Once the user opens the notifications window, the displayed notifications shall be marked read.
@@ -70,8 +70,8 @@
 57. The owner of a service shall receive a message when someone applies to their service.
 58. The applicant of a service shall receive a notification is the owner of the service accepts their application.
 59. The applicants and the participants of a service shall receive a notification if the service has been edited by the owner.
-60. The participants of an event shall receive a notification if it is edited by the organizer. *
-61. Add links to notification *
+60. The participants of an event/service shall receive a notification if it is edited by the organizer. *
+61. Add links to notification.
 
 ### Time credits
 62. Users shall have time credits.
@@ -125,7 +125,7 @@
 109. Services must display a location information
 110. Services shall have a map to display the location
 111. Users shall enter physical location or Zoom link when creating services. *
-112. Users can search for services by entering any location. *
+112. Users can search for services by entering any location.
 113. Rating
 114. Service filtering shall be from a single page. *
 
@@ -155,14 +155,13 @@
 
 ## Administration *
 
-### Admins *
+### Admins 
 148. The system has admin roles.
-149. Admins can review flags users, services, events.
-150. Admins can remove services, events or users.
-151. Admins shall go through newly created services and pick one of them every week.
-152. There shall be 3 featured services for every week
-153. This service shall be displayed as "featured" at the home page.
-154. These services will be displayed until the admin removes them.
+149. Admins can review flags users, services, events. *
+150. Admins can remove services, events or users.*
+152. There shall be 3 featured services *
+153. This service shall be displayed as "featured" at the home page.*
+154. These services will be displayed until the admin removes them.*
 
 ## Admin Dashboard *
 154. Admins shall see when users are attending to a service.
