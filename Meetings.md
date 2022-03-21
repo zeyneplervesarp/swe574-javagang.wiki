@@ -47,4 +47,20 @@
 * Uskudarli hoca also gave the example of ekşisözlük users and a newbie needing to be able to put 10 entries and they need to be approved by experienced users in order for the newbies to persist in the system.
 * Maybe suggestions inside search results.
 
+# Week 4 // 21st March
+
+* We have went over the new requirements. 
+* We talked about Social Search and how it can be integrated with W3C Activity Streams standards.
+* We have reviewed our last sprint, reviewed issues, went over the new codes altogether. Closed completed issues.
+* We then planned our next sprint. 
+* We went back to the requirements and created more issues and assigned them to team members.
+* Some notes we took;
+** The rating is saved after the service is completed. In more detail; After the handshake is completed, the service is completed, then the rating is saved. --> On the screen there is a pop up opens and you input rating and confirm that the service was completed. The rating will be between 0-5. 
+* We should run all system tests before pushing.
+* We then talked about how to debug a front-end. 
+
+
+
+
+
 
