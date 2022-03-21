@@ -202,6 +202,6 @@
 180. The System shall log activity when a user attempts to log in unsuccessfully.
 
 ## Recommendation *
-181. The System shall show brand new users recommendations based on other users' activities that they follow. 
+181. The System shall show brand new users recommendations based on their tags. 
 182. The System shall show recommendations based on the users behaviour.
 
