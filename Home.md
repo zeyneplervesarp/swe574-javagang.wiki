@@ -14,9 +14,9 @@ Welcome to the swe574-javagang wiki!
 
 [Policies](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Policies)
 
-## Common Terms of This Project
+## Glossary of This Project
 
-[Common Terms](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Common-Terms)
+[Glossary](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Glossary)
 
 ## Research Topics
 
@@ -26,7 +26,12 @@ Welcome to the swe574-javagang wiki!
 
 [Requirements](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Requirements)
 
+## Mockups
+
+[Mockups](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Mockups)
+
 ## Our Meeting Notes
 
 [Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
 
+[Week 5 -  March 28th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-5---28th-March)
