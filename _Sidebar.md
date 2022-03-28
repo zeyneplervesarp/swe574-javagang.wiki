@@ -16,7 +16,7 @@ Welcome to the swe574-javagang wiki!
 
 ## Glossary of This Project
 
-[Glossary](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Common-Terms)
+[Glossary](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Glossary)
 
 ## Research Topics
 
