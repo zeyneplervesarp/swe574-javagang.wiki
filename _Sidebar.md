@@ -26,6 +26,10 @@ Welcome to the swe574-javagang wiki!
 
 [Requirements](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Requirements)
 
+## Mockups
+
+[Mockups](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Mockups)
+
 ## Our Meeting Notes
 
 [Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
