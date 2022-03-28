@@ -14,9 +14,9 @@ Welcome to the swe574-javagang wiki!
 
 [Policies](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Policies)
 
-## Common Terms of This Project
+## Glossary of This Project
 
-[Common Terms](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Common-Terms)
+[Glossary](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Common-Terms)
 
 ## Research Topics
 
