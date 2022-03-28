@@ -10,7 +10,7 @@ At the start of the meeting Professor Uskudarlı has joined us, we talked about 
 * Human-centric computing
 * Person-in-the-loop community
 
-#What we did
+# What we did
 * We planned our next sprint
 * Approved the Pull Requests, reviewed the code
 * Talked about what's important and re-prioritized the issues.
