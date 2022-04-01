@@ -123,7 +123,7 @@
 
 7.12. The participants of an event/service shall receive a notification if it is edited by the organizer. *
 
-7.13. Add links to notification.
+7.13. The system shall display notifications with links inside them.
 
 ### 8. Time credits
 8.1. Users shall have time credits.
@@ -221,9 +221,8 @@
 
 11.16. Users can search for services by entering any location.
 
-11.17. Rating
+11.19. Service filtering shall be from a single page. *
 
-11.18. Service filtering shall be from a single page. *
 
 ### 12. Editing Services *
 12.1. The system shall notify the applicant users when the creator changes something in the service.
@@ -239,18 +238,18 @@
 ## 13. Deadlines *
 13.1. If a service is on zoom, application can be done until 30 minutes before the service start time.
 
-13.2. The service creator shall not be able to edit the service if 24 hours is left to until the service  starts.
+13.2. The service creator shall edit the service until before 24 hours is left to service start time.
 
-13.3. Users shall not be able to apply for a service past the deadline set by the owner of the service.
+13.3. Users shall be able to apply for a service if the deadline of a service is not passed.
 
 ## 14. Events *
-14.1. Users shall be able to create events.
+14.1. The system shall let users to create events.
 
-14.2. The users shall be able to participate in events. 
+14.2. The system shall let users to participate in events. 
 
-14.3. Members shall not lose/gain time credits by creating/joining an event.
+14.3. The system shall charge 0 time credits from users who attend events.
 
-14.4. There shall be no limit to the number of people joining an event.
+14.4. The system shall set the quota of an event to limitless.
 
 14.5. When creating an event, the member shall be asked to enter the name of the event, a short description, select tags, enter a location,
      and the day and time.
@@ -259,24 +258,22 @@
 
 14.7. The system shall display the guests of an event on the event information page.
 
-14.8. The system should make recommendations to the users based on the past events that they have participated
+14.8. The system should make recommendations to the users based on the past events that they have participated.
 
-14.9. Events must display the location of an event
+14.9. The events shall include the location of the event. 
 
 ## 15. Administration *
 
 ### 15.1. Admins
-15.1.1. The system has admin roles.
+15.1.1. The system shall contain admin roles.
 
-15.1.2. Admins can review flags users, services, events. *
+15.1.2. The admins can review and flag users, services, events. *
 
-15.1.3. Admins can remove services, events or users.*
+15.1.3. The admins shall remove services, events or users from the system.*
 
-15.1.4. There shall be 3 featured services *
+15.1.4. The admin shall pick 3 featured services. *
 
-15.1.5. This service shall be displayed as "featured" at the home page.*
-
-15.1.6. These services will be displayed until the admin removes them.*
+15.1.5. The system shall display featured services to the user. *
 
 ## 15.2. Admin Dashboard *
 15.2.1. Admins shall see when users are attending to a service.
@@ -296,31 +293,33 @@
 
 15.3.2. If a service is flagged by more than 5 users, the service shall be reviewed by an admin. *
 
-15.3.3. Users can flag events as not appropriate. **
+15.3.3. Users can flag events as "not appropriate". **
 
 15.3.4. Users shall be able to flag other members.
 
 ## 16. User Schedule *
-16.1. User history page shall be accessible from the profile page.
 
-16.2. Users shall see their activity.
+16.1. The user shall view their history on their profile page.
 
-16.3. Users shall see activities of the users they follow.
+16.2. Users shall view their activity.
 
-16.4. Users shall see if the users they follow are attending to a service.
+16.3. Users shall view activities of the users they follow.
 
-16.5. Users shall see if the users they follow are attending to an event.
+16.4. Users shall view if the users they follow are attending to a service.
 
-16.6. Users shall see if the users they follow are creating  a service.
+16.5. Users shall view if the users they follow are attending to an event.
 
-16.7. Users shall see if the users they follow are creating an event.
+16.6. Users shall view if the users they follow are creating  a service.
 
-16.8. Users shall see if the users they follow have started following another user.
+16.7. Users shall view if the users they follow are creating an event.
+
+16.8. Users shall view if the users they follow have started following another user.
 
 ## 17. Search *
-17.1. Service filtering shall be from a single page. *
 
-17.2. The system shall output personalized search results for each user.
+17.1  The system shall display all services so that they can be filtered in one page. *
+
+17.2. The system shall display personalized search results for each user.
 
 17.3. The system shall personalize search results according to the follow list, tags, events they have attended to.
 
