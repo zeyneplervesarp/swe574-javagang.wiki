@@ -1,6 +1,6 @@
 **The new requirements are marked with bold text.**
 
-#1. System Features (Functional Requirements)
+# 1. System Features (Functional Requirements)
 
 In this section, the functional requirements are categorized by features. 
 
