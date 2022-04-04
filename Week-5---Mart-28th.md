@@ -20,3 +20,8 @@ At the start of the meeting Professor Uskudarlı has joined us, we talked about 
 * The group will go over the requirements until April 1st
 * After the first item is done, Professor Uskudarlı will be notified so that she can go over the requirements. [Issue for Professor Uskudarlı](https://github.com/zeyneplervesarp/swe574-javagang/issues/64)
 
+# Participants
+* Zeynep Ece Sarıoğlu
+* Zeynep Deniz Yılmaz
+* Sarp Basaraner
+* Zeynep Gültekin
