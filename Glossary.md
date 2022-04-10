@@ -30,4 +30,4 @@ if a service has lasted an hour, the receiver loses 1 time credit, and the offer
 
 **service**: A meeting that is offered by a user, that can be applied by other users, paid by time currency. The user offers their services, teaching what they know in order to gain time credits.
 
-
+**virtual service**: A service that is offered via a zoom link. It does not take place physically. 
