@@ -12,6 +12,7 @@
 # Action Items
 * Finalize the Milestone
 * Go over the sequence diagrams and make sure they are in line with use-case diagrams and class diagram.
+* Professor Uskudarli will work in [this issue.](https://github.com/zeyneplervesarp/swe574-javagang/issues/64)
 
 # Participants
 * Zeynep Ece Sarıoğlu
