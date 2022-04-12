@@ -34,6 +34,8 @@ Welcome to the swe574-javagang wiki!
 
 [Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
 
-[Week 5 -  March 28th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-5---28th-March)
+[Week 5 -  March 28th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-5---Mart-28th)
 
 [Week 6 - April 4th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-6-April-4th)
+
+[Week-7 - April 11st](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-7--April-11st)
