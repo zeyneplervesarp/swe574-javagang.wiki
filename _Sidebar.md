@@ -45,3 +45,8 @@
 [Week 6 - April 4th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-6-April-4th)
 
 [Week-7 - April 11st](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-7--April-11st)
+
+
+## Milestone Reports
+
+[Milestone Report #1 - April 18th - Community Building Features](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Milestone-Report-%231---April-18th---Community-building-features)
