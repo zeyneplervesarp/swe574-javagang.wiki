@@ -38,6 +38,12 @@ This was our first milestone after our first Customer Demo.
 
 ## Retrospective Introspection
 
+### The Good
+
+### The Bad
+
+### ... and The Ugly
+
 
 
 
