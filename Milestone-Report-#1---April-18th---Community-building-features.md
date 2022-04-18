@@ -36,4 +36,9 @@ This was our first milestone after our first Customer Demo.
 ✅ [Featured services frontend implementation](https://github.com/zeyneplervesarp/swe574-javagang/issues/80)
 
 
+## Retrospective Introspection
+
+
+
+
 
