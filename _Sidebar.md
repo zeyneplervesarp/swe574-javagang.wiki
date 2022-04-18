@@ -22,9 +22,11 @@
 
 [Research Topics](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Research-Topics)
 
-## 💈 Requirements
+## 💈 Software Requirements Specification
 
 [Requirements](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Requirements)
+
+[SRS Document](https://github.com/zeyneplervesarp/swe574-javagang/blob/develop/SWE574%20SRS%20Document%20v1.pdf)
 
 ## ✉️ Design and Scenarios
 
