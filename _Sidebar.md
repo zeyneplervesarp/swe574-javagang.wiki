@@ -30,6 +30,8 @@
 
 [Personas](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Personas)
 
+[Scenarios](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Scenarios)
+
 [Mockups](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Mockups)
 
 ## 📖 Our Meeting Notes
