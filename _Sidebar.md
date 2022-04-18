@@ -1,6 +1,4 @@
-Welcome to the swe574-javagang wiki!
-
-## Who we are: 
+## 👨‍👨‍👦‍👦 Who we are: 
 
 [Zeynep Deniz Yılmaz](https://github.com/ZeynepDYilmaz)
 
@@ -10,27 +8,27 @@ Welcome to the swe574-javagang wiki!
 
 [Sarp Güney Başaraner](https://github.com/sgbasaraner)
 
-## Our Policies
+## ✍️ Our Policies
 
 [Policies](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Policies)
 
-## Glossary of This Project
+## 👨‍🏫 Glossary of This Project
 
 [Glossary](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Glossary)
 
-## Research Topics
+## 🔬 Research Topics
 
 [Research Topics](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Research-Topics)
 
-## Requirements
+## 💈 Requirements
 
 [Requirements](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Requirements)
 
-## Mockups
+## ✉️ Mockups
 
 [Mockups](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Mockups)
 
-## Our Meeting Notes
+## 📖 Our Meeting Notes
 
 [Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
 
