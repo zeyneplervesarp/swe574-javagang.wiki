@@ -28,7 +28,7 @@
 
 ## ✉️ Design and Scenarios
 
-
+[Personas](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Personas)
 
 [Mockups](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Mockups)
 
