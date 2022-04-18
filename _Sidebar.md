@@ -26,7 +26,9 @@
 
 [Requirements](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Requirements)
 
-## ✉️ Mockups
+## ✉️ Design and Scenarios
+
+
 
 [Mockups](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Mockups)
 
