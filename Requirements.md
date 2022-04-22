@@ -2,9 +2,9 @@
 
 # 1. System Features (Functional Requirements)
 
-In this section, the functional requirements are categorized by features. 
+In this section, the functional requirements are categorized by features.
 
-# 1.1. Services 
+# 1.1. Services
 
 ## 1.1.1. Creating Services
 
@@ -28,7 +28,7 @@ In this section, the functional requirements are categorized by features.
 
 1.1.1.10. The system shall maintain "application deadline" information of a service. *
 
-1.1.1.11. The system shall maintain location information of a service. 
+1.1.1.11. The system shall maintain location information of a service.
 
 1.1.1.12. The system shall enable users to choose between a physical service or a virtual service while creating a service. *
 
@@ -36,15 +36,15 @@ In this section, the functional requirements are categorized by features.
 
 ## 1.1.2. Applying for Services
 
-1.1.2.1. The system shall allow users with enough time credits to apply for a service. 
+1.1.2.1. The system shall allow users with enough time credits to apply for a service.
 
 ## 1.1.3. Listing Services
 
-1.1.3.1. The system shall display services sorted by the distance to a logged-in user's location. 
+1.1.3.1. The system shall display services sorted by the distance to a logged-in user's location.
 
-1.1.3.2. The system shall display services sorted by their created date and service's date. 
+1.1.3.2. The system shall display services sorted by their created date and service's date.
 
-1.1.3.3. The system shall alow users to search for services by entering location. 
+1.1.3.3. The system shall alow users to search for services by entering location.
 
 ## 1.1.4 Editing Services
 
@@ -107,7 +107,7 @@ In this section, the functional requirements are categorized by features.
 
 1.3.1.2. The system shall allow user to enter any tag except illegal tags.
 
-## 1.3.2. Adding tags 
+## 1.3.2. Adding tags
 1.3.2.1. The system shall maintain tags linked to the users skills.
 
 1.3.2.2. The system shall maintain tags linked to the users interests.
@@ -118,11 +118,11 @@ In this section, the functional requirements are categorized by features.
 
 ## 1.3.3. Handling Tags
 
-1.3.3.1. The system shall maintain a list of illegal tags. 
+1.3.3.1. The system shall maintain a list of illegal tags.
 
 # 1.4. Notifications
 
-## 1.4.1. Sending Notifications 
+## 1.4.1. Sending Notifications
 
 1.4.1.1. The system shall send notification to a user when another user follows them.
 
@@ -142,18 +142,18 @@ In this section, the functional requirements are categorized by features.
 
 1.4.2.1. The system shall maintain the link to the event belonging to the notification.
 
-1.4.2.2. The system shall mark notifications as read when the receiving user reads them. 
+1.4.2.2. The system shall mark notifications as read when the receiving user reads them.
 
 
 # 1.5. Time Credit Dynamics
 
-## 1.5.1 Obtaining Time Credits 
+## 1.5.1 Obtaining Time Credits
 
 1.5.1.1. The system shall increase time credits of a creator user by specified credit amount of a service, when the service is completed.
 
-## 1.5.2. Holding Time Credits 
+## 1.5.2. Holding Time Credits
 
-1.5.2.1. The system shall maintain credits on hold of a user. 
+1.5.2.1. The system shall maintain credits on hold of a user.
 
 1.5.2.2. The system shall hold credits of an applicant user, until the service they applied for is complete.
 
@@ -161,11 +161,11 @@ In this section, the functional requirements are categorized by features.
 
 1.5.3.1. The system shall decrease the attending user's time credits after the service the user attended is completed.
 
-## 1.5.4. Handling Time Credits 
+## 1.5.4. Handling Time Credits
 
 1.5.4.1. The system shall maintain an upper limit of the user time credits.
 
-1.5.4.2. The system shall maintain an lower limit of the user time credits.
+1.5.4.2. The system shall maintain a lower limit of the user time credits.
 
 1.5.4.3. The system shall maintain a time credit quota for every user.
 
@@ -181,7 +181,7 @@ In this section, the functional requirements are categorized by features.
 
 # 1.6. Reputation Dynamics
 
-## 1.6.1. Handling Reputation Points 
+## 1.6.1. Handling Reputation Points
 1.6.1.1. The system shall maintain reputation points for every user.
 
 1.6.1.2. The system shall assign 10 reputation points to the newly signed-up users by default.
@@ -190,46 +190,45 @@ In this section, the functional requirements are categorized by features.
 
 1.6.2.1. The system shall enable users to rate the creator of the service during the completion of the service.
 
-1.6.2.2. The system shall allow users to select the rating from 0 to 5. 
+1.6.2.2. The system shall allow users to select the rating from 0 to 5.
 
 1.6.2.3. The system shall calculate the reputation points from the ratings that are given to that user.
 
 ## 1.6.3. Losing Reputation Points
 
-1.6.3.1. The system shall decrease 10 reputation points from the user that does not show up to the service they created. 
+1.6.3.1. The system shall decrease 10 reputation points from the user that does not show up to the service they created.
 
 1.6.3.2. The system shall decrease 5 reputation points from the creator user if the user cancells the service after the cancellation deadline.
 
 1.6.3.3. The system shall decrease 5 reputation points from the applicant user if the applicant user cancels the application of the service after the cancellation deadline.
 
-1.6.3.4.  The system shall maintain a users reputation point to the lower limit of 0. 
+1.6.3.4.  The system shall maintain a users reputation point to the lower limit of 0.
 
 # 1.7. Administration
 
-## 1.7.1. Admin Functionality 
-1.7.1.1. The system shall contain admin roles.
+## 1.7.1. Admin Functionality
 
-1.7.1.2. The admins can review users profiles.
+1.7.1.1. The system shall enable admins to view user profiles as a list.
 
-1.7.1.3. The admins can flag users profiles. 
+1.7.1.2. The system shall enable admins to flag users profiles.
 
-1.7.1.4. The admins can review services.
+1.7.1.3. The system shall enable admins to view services as a list.
 
-1.7.1.5. The admins can flag services.
+1.7.1.4. The system shall enable admins to flag services.
 
-1.7.1.6. The admins can review events.
+1.7.1.5. The system shall enable admins to view events as a list.
 
-1.7.1.7. The admins can flag events.
+1.7.1.6. The system shall enable admins to flag events.
 
-1.7.1.8. The admins can remove services from the system.*
+1.7.1.7. The system shall enable admins to remove services from the system.*
 
-1.7.1.9. The admins can remove events from the system.*
+1.7.1.8. The system shall enable admins to remove events from the system.*
 
-1.7.1.10. The admins can remove users from the system.*
+1.7.1.9. The system shall enable admins to remove users from the system.*
 
-1.7.1.11. The admin shall pick 3 services to be featured. *
+1.7.1.10. The system shall enable admins to pick 3 services to be featured. *
 
-1.7.1.12. The system shall display featured services to the user. *
+1.7.1.11. The system shall enable users to view featured services. *
 
 ## 1.7.2. Admin Dashboard Functionality *
 1.7.2.1. The system shall display to an admin when users are attending to a service.
@@ -246,11 +245,11 @@ In this section, the functional requirements are categorized by features.
 
 # 1.8. Flagging
 
-1.8.1. The system shall enable users to flag services. 
+1.8.1. The system shall enable users to flag services.
 
 1.8.2. The system shall enable the admin to review the service, when the service is flagged by 5 different users.
 
-1.8.3. The system shall enable users to flag events as "not appropriate". 
+1.8.3. The system shall enable users to flag events as "not appropriate".
 
 1.8.4. The system shall enable users to flag other users.
 
@@ -268,7 +267,7 @@ In this section, the functional requirements are categorized by features.
 
 # 1.10. Search *
 
-1.10.1  The system shall enable users to display all services. 
+1.10.1  The system shall enable users to display all services.
 
 1.10.2  The system shall enable users to filter all displayed services.
 
@@ -306,7 +305,7 @@ In this section, the functional requirements are categorized by features.
 
 1.13.3. The system shall assign a "newcomer" badge to users that have participated in less than or equal to 10 services.
 
-1.13.4. The system shall assign a "mentor" badge to a user that have participated in 10 services from a newcomer. 
+1.13.4. The system shall assign a "mentor" badge to a user that have participated in 10 services from a newcomer.
 
 1.13.5. The system shall assign a "super mentor" badge to a user that have participated in 10 services from a newcomer.
 
@@ -344,7 +343,7 @@ In this section, the functional requirements are categorized by features.
 2.2.1.10. The system shall display filtered and sorted service information after user authenticates to the system.
 
 
-## 2.2.2. Authorization 
+## 2.2.2. Authorization
 2.2.2.1. The system shall generate a token for user authentication.
 
 2.2.2.2. The system shall authenticate registered and logged-in users.
@@ -354,9 +353,9 @@ In this section, the functional requirements are categorized by features.
 
 ## 2.2.3. Users and Authorization
 
-2.2.3.1 The system shall have member type users. 
+2.2.3.1 The system shall assign regular users "member type" users.
 
-2.2.3.2. The system shall have admin type users.
+2.2.3.2. The system shall assign administrative users "admin type" users.
 
 2.2.3.3. The system shall allow users to display their own profiles.
 
@@ -376,7 +375,7 @@ In this section, the functional requirements are categorized by features.
 
 2.2.3.11. The system shall enable users to flag other services *
 
-2.2.3.12. The system shall allow guests to only view services. 
+2.2.3.12. The system shall allow guests to only view services.
 
 
 # 3. External Interface Requirements
@@ -406,9 +405,9 @@ In this section, the functional requirements are categorized by features.
 
 3.1.1.4. The system shall display to the user events created by the users that they follow. *
 
-3.1.1.5. The system shall display a "featured services" section to the users homepage. 
+3.1.1.5. The system shall display a "featured services" section to the users homepage.
 
-3.1.1.6. The system shall display a list of services in users homepage. 
+3.1.1.6. The system shall display a list of services in users homepage.
 
 3.1.1.7. The system shall display a list of events in users homepage.
 
