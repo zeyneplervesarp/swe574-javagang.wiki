@@ -321,7 +321,11 @@ In this section, the functional requirements are categorized by features.
 
 1.13.7. The system shall assign a "community builder" badge to a user that organized more than 10 events.
 
-1.13.8. The system shall assign a "guru" badge to a user that have more than 50 reputation points.
+1.13.8. The system shall assign a "reputable" badge to a user that have more than 10 reputation points.
+
+1.13.9. The system shall assign a "well-known badge to a user that have more than 25 reputation points.
+
+1.13.10. The system shall assign a "guru" badge to a user that have more than 50 reputation points.
 
 
 # 2. Non-Functional Requirements
