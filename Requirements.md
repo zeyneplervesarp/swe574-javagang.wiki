@@ -243,6 +243,14 @@ In this section, the functional requirements are categorized by features.
 
 1.7.2.6. The system shall display to an admin every unsuccessful user login.
 
+1.7.2.7. The system shall display to an admin the count of registered users within last 24 hours, last week, last month, and all time.
+
+1.7.2.8. The system shall display to an admin the count of approved service joins within last 24 hours, last week, last month, and all time.
+
+1.7.2.9. The system shall display to an admin the count of created services within last 24 hours, last week, last month, and all time.
+
+1.7.2.10. The system shall display to an admin the count of service applications within last 24 hours, last week, last month, and all time.
+
 # 1.8. Flagging
 
 1.8.1. The system shall enable users to flag services.
