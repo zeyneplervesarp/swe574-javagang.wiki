@@ -313,7 +313,7 @@ In this section, the functional requirements are categorized by features.
 
 1.13.3. The system shall assign a "newcomer" badge to users that have participated in less than or equal to 10 services.
 
-1.13.4. The system shall assign a "mentor" badge to a user that have participated in 10 services from a newcomer.
+1.13.4. The system shall assign a "mentor" badge to a user that have participated in 5 services from a newcomer.
 
 1.13.5. The system shall assign a "super mentor" badge to a user that have participated in 10 services from a newcomer.
 
