@@ -44,11 +44,11 @@
 
 [Week 6 - April 4th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-6-April-4th)
 
-[Week-7 - April 11st](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-7--April-11st)
+[Week 7 - April 11st](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-7--April-11st)
 
-[Week-8 - April 18th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-8-April-18th)
+[Week 8 - April 18th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-8-April-18th)
 
-[Week-9 - April 25th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-9-April-25th)
+[Week 9 - April 25th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-9-April-25th)
 
 
 ## 🚴‍♀️ Milestone Reports
