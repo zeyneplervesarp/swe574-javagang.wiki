@@ -7,7 +7,7 @@ Check our the panel on the right side to navigate to the relevant pages.
 
 ## 📖 Our Meeting Notes
 
-[Meetings](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
+[Meetings Week 1 - 4](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
 
 [Week 5 -  March 28th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-5---Mart-28th)
 
