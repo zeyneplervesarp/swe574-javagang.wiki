@@ -1,6 +1,6 @@
 ## Welcome to repository of SWE574 Spring 2022 ! 
 
-We are **ZeyneplerveSarp**, the only team to proceed the SWE573 choosing the Java language over Python! 
+We are the **Java Gang** a.k.a. **ZeyneplerveSarp**, the only team to proceed the SWE573 choosing the Java language over Python! 
 
 Check our the panel on the right side to navigate to the relevant pages. 
 
