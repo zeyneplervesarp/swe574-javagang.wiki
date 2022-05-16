@@ -10,6 +10,8 @@
 
 [Admin Dashboard](https://github.com/zeyneplervesarp/swe574-javagang/milestone/2)
 
+[2nd Customer Demo](https://github.com/zeyneplervesarp/swe574-javagang/milestone/7)
+
 # Final Demo
 
 [Search Feature completion](https://github.com/zeyneplervesarp/swe574-javagang/milestone/3)
