@@ -58,4 +58,4 @@
 
 [Milestone Planning](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Milestone-Planning)
 
-[Milestone Report #1 - April 18th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Milestone-Report-%231---April-18th)
+[Milestone Report #1 - April 18th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Milestone-Report-%231---April-18th)[Milestone Report #2 - May 16th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Milestone-Report-%232-May-16th)
