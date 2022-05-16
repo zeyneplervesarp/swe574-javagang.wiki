@@ -66,19 +66,13 @@ This is our second Customer Demo.
 
 ### 😇 The Good
 
-* Execution is flowing. 
+* Execution is still flowing. 
 
-* Kanban board is great to track issues & sprints & progress.
-
-* Observable outcomes are developed each sprint. 
+* We came across technical problems about security, frontend & backend and learned how to solve them.
 
 ### 😈 The Bad
 
-* We had some bugs because we realized we didn't write tests to cover all the new features.
-
-* Sprint planning can be improved. Tasks we took on were sometimes too big to chew.
-
-* We learned that we can allocate our resources better. Some instances we changed the issues between each other to get faster. 
+* We learned that with JPA, deleting objects from the database may cause orphan problems 
 
 ### 💩 ... and The Ugly
 
