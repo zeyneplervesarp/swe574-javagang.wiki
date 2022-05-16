@@ -1,6 +1,6 @@
 # Community building features
 
-This was our first milestone after our first Customer Demo. 
+This is our second Customer Demo. 
 
 ## The Milestones that were presented: 
 [Admin Dashboard](https://github.com/zeyneplervesarp/swe574-javagang/milestone/2)
@@ -40,6 +40,28 @@ This was our first milestone after our first Customer Demo.
 
 ✅ [Admin dashboard mockup](https://github.com/zeyneplervesarp/swe574-javagang/issues/25)
 
+
+**
+
+✅ [Delete user button must not be visible in own profiles](https://github.com/zeyneplervesarp/swe574-javagang/issues/190)
+
+✅ [rating summary in users page formatting](https://github.com/zeyneplervesarp/swe574-javagang/issues/189)
+
+✅ [Activity streams - polishing](https://github.com/zeyneplervesarp/swe574-javagang/issues/181)
+
+✅ [Jwt error for search](https://github.com/zeyneplervesarp/swe574-javagang/issues/188)
+
+✅ [Socialhub admin page Navbar profile button](https://github.com/zeyneplervesarp/swe574-javagang/issues/187)
+
+✅ [Pagination in admin - services page](https://github.com/zeyneplervesarp/swe574-javagang/issues/184)
+
+✅ [Pagination in admin-services page](https://github.com/zeyneplervesarp/swe574-javagang/issues/183)
+
+✅ [Users table in the admin dashboard doesn't fit](https://github.com/zeyneplervesarp/swe574-javagang/issues/169)
+
+✅ [2nd Customer Demo Milestone Report](https://github.com/zeyneplervesarp/swe574-javagang/issues/203)
+
+
 ## Retrospective Introspection
 
 ### 😇 The Good
@@ -60,7 +82,7 @@ This was our first milestone after our first Customer Demo.
 
 ### 💩 ... and The Ugly
 
-* The rakı event was cancelled last weekend. 
+* The rakı event was cancelled again.
 
 
 
