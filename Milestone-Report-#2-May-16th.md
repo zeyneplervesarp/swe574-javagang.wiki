@@ -26,6 +26,19 @@ This was our first milestone after our first Customer Demo.
 
 ✅ [Admins should be able to ban users - frontend](https://github.com/zeyneplervesarp/swe574-javagang/issues/132)
 
+✅ [Visualization of the data - User activity - Admin dashboard](https://github.com/zeyneplervesarp/swe574-javagang/issues/136)
+
+✅ [Persist login attempts](https://github.com/zeyneplervesarp/swe574-javagang/issues/123)
+
+✅ [endpoints for admins can remove services, events or users](https://github.com/zeyneplervesarp/swe574-javagang/issues/56)
+
+✅ [feature impl backend](https://github.com/zeyneplervesarp/swe574-javagang/issues/48)
+
+✅ [add flag to servce and event dto](https://github.com/zeyneplervesarp/swe574-javagang/issues/49)
+
+✅ [Add Admin Role](https://github.com/zeyneplervesarp/swe574-javagang/issues/32)
+
+✅ [Admin dashboard mockup](https://github.com/zeyneplervesarp/swe574-javagang/issues/25)
 
 ## Retrospective Introspection
 
