@@ -54,6 +54,8 @@
 
 [Week 11 - May 9th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-11---May-9th)
 
+[Week 12 - May 16th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-12---May-16th)
+
 ## 🚴‍♀️ Milestone Reports
 
 [Milestone Planning](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Milestone-Planning)
