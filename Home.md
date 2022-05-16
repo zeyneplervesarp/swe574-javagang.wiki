@@ -22,3 +22,5 @@ Check our the panel on the right side to navigate to the relevant pages.
 [Week 10 - May 1st](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-10---May-1st)
 
 [Week 11 - May 9th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-11---May-9th)
+
+[Week 12 - May 16th](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Week-12---May-16th)
