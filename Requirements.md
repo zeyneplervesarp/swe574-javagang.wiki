@@ -12,27 +12,27 @@ In this section, the functional requirements are categorized by features.
 
 1.1.1.2. The user shall be able to apply to services.
 
-1.1.1.3. Only one user shall be able to be the creator of one service.
+1.1.1.3. Only one user shall be the creator of one service.
 
-1.1.1.4. Only registered users shall be able to create services.
+1.1.1.4. Only registered users shall create services.
 
 1.1.1.5. The user shall be able to apply for other users' services.
 
-1.1.1.6. The user shall be able to determine a quote of attendees of the service they create.
+1.1.1.6. The user shall determine a quote of attendees of the service they create.
 
-1.1.1.7. The user shall be able to input date information of the service they create.
+1.1.1.7. The user shall input date information of the service they create.
 
-1.1.1.8. The user shall be able to input time information of the service they create.
+1.1.1.8. The user shall input time information of the service they create.
 
-1.1.1.9. The user shall be able to input description of the service they create.
+1.1.1.9. The user shall input description of the service they create.
 
-1.1.1.10. The user shall be able to input application deadline of the service they create. *
+1.1.1.10. The user shall be input application deadline of the service they create. *
 
-1.1.1.11. The user shall be able to input location information of the service they create.
+1.1.1.11. The user shall input location information of the service they create.
 
-1.1.1.12. The user shall be able to choose between a physical service or a virtual service while creating a service. *
+1.1.1.12. The user shall choose between a physical service or a virtual service while creating a service. *
 
-1.1.1.13. The user shall be able to input a zoom link while creating a virtual service.
+1.1.1.13. The user shall input a zoom link while creating a virtual service.
 
 ## 1.1.2. Applying for Services
 
@@ -52,7 +52,6 @@ In this section, the functional requirements are categorized by features.
 
 1.1.4.2. The admin shall be able to delete services.
 
-1.1.4.3. The admin shall be able to delete events.
 
 ## 1.1.5. Deadlines of Services
 
@@ -64,11 +63,11 @@ In this section, the functional requirements are categorized by features.
 
 ## 1.1.6. The Handshake of Services
 
-1.1.6.1. The attending user shall be able to approve the service after they have attended it.
+1.1.6.1. The attending user shall approve the service to confirm they have attended it.
 
-1.1.6.2. The creator user shall be able to approve that the service is completed.
+1.1.6.2. The creator user shall approve that the service is completed.
 
-1.1.6.3. The creator user shall be able to complete a service after all attendees have confirmed that the service took place.
+1.1.6.3. The creator user shall complete a service after all attendees have confirmed that the service took place.
 
 # 1.2. Events
 
@@ -79,43 +78,42 @@ In this section, the functional requirements are categorized by features.
 
 1.2.1.3. The system shall set the quota of an event to limitless when an event is being created.
 
-1.2.1.4. The user shall be able to input name of the event they are creating.
+1.2.1.4. The user shall input name of the event they are creating.
 
-1.2.1.5. The user shall be able to input short description of the event they are creating.
+1.2.1.5. The user shall input short description of the event they are creating.
 
-1.2.1.6. The user shall be able to select tags of the event they are creating.
+1.2.1.6. The user shall select tags of the event they are creating.
 
-1.2.1.7. The user shall be able to input location of the event they are creating.
+1.2.1.7. The user shall input location of the event they are creating.
 
-1.2.1.8. The user shall be able to date of the event they are creating.
+1.2.1.8. The user shall input date of the event they are creating.
 
-1.2.1.9. The user shall be able to time of the event they are creating.
+1.2.1.9. The user shall input time of the event they are creating.
 
 
 ## 1.2.2. Attending Events
 
-1.2.1.1. The users shall be able to participate in events. 
+1.2.1.1. The users shall be able to participate in events.
 
 # 1.3. Tags
 
 ## 1.3.1. Creating Tags
 
-1.3.1.1. The user shall be able to add tags to their profile. 
+1.3.1.1. The user shall be able to add tags to their profile.
 
-1.3.1.2. The user shall be able to create a new tag when the tag does not exist in the system. 
+1.3.1.2. The user shall be able to create a new tag when the tag does not exist in the system.
 
-1.3.1.3. The user shall be able to add tags to services they are creating.
+1.3.1.3. The user shall add tags to services they are creating.
 
-1.3.1.4. The user shall not be able to enter illegal tags. 
+1.3.1.4. The user shall not enter illegal tags.
 
 ## 1.3.2. Adding tags
-1.3.2.1. The user shall be able to add tags to their profile page that can be linked to their skills. 
+1.3.2.1. The user shall be able to add tags to their profile page that can be linked to their skills.
 
 1.3.2.2. The user shall be able to add tags to their profile page that can be linked to their interests.
 
-1.3.2.3. The user shall be able to add tags to the services they create.
+1.3.2.3. The user shall add tags to the services they create.
 
-1.3.2.4. The user shall be able to add tags to the events they create.
 
 # 1.4. Notifications
 
@@ -156,19 +154,19 @@ In this section, the functional requirements are categorized by features.
 
 ## 1.5.4. Handling Time Credits
 
-1.5.4.1. The user shall not be able to have more time credits than the upper limit.
+1.5.4.1. The user shall not have more time credits than the upper limit.
 
-1.5.4.2. The user shall not be able to have less time credits than the lower limit.
+1.5.4.2. The user shall not have less time credits than the lower limit.
 
 1.5.4.3. The newly registered user shall receive 5 time credits.
 
-1.5.4.4. Only the user shall be able to view their own time credit balance.
+1.5.4.4. Only the user shall view their own time credit balance.
 
 ## 1.5.5. Time Credits Interacting With Other Features
 
-1.5.5.1. The users shall not be able to offer any services when they reach the upper limit of their time credits
+1.5.5.1. The users shall not offer any services when they reach the upper limit of their time credits
 
-1.5.5.2. The users shall not be able to consume any services when they reach the lower limit of their time credits
+1.5.5.2. The users shall not consume any services when they reach the lower limit of their time credits
 
 # 1.6. Reputation Dynamics
 
@@ -179,7 +177,7 @@ In this section, the functional requirements are categorized by features.
 
 ## 1.6.2. Obtaining Reputation Points
 
-1.6.2.1. The users who attended the service shall be able to rate the creator of the service, after service completion.
+1.6.2.1. The users who attended the service shall rate the creator of the service, after service completion.
 
 1.6.2.2. The users shall be able to select the rating from 0 to 5.
 
@@ -198,15 +196,15 @@ In this section, the functional requirements are categorized by features.
 
 ## 1.7.1. Admin Functionality
 
-1.7.1.1. The admin shall be able to see on the dashboard the user profiles as a list.
+1.7.1.1. The admin shall see on the dashboard the user profiles as a list.
 
 1.7.1.2. The admin shall be able to flag users profiles.
 
-1.7.1.3. The admin shall be able to see services as a list on the dashboard.
+1.7.1.3. The admin shall see services as a list on the dashboard.
 
 1.7.1.4. The admin shall be able to flag services on the dashboard.
 
-1.7.1.5. The admin shall be able to see events as a list on the dashboard.
+1.7.1.5. The admin shall see events as a list on the dashboard.
 
 1.7.1.6. The admin shall be able to flag events.
 
@@ -222,25 +220,29 @@ In this section, the functional requirements are categorized by features.
 
 ## 1.7.2. Admin Dashboard Functionality *
 
-1.7.2.1. The admin shall be able to see on the dashboard when users are attending to a service.
+1.7.2.1. The admin shall see on the dashboard when users are attending to a service.
 
-1.7.2.2. The admin shall be able to see on the dashboard when the users are attending to an event.
+1.7.2.2. The admin shall see on the dashboard when the users are attending to an event.
 
-1.7.2.3. The admin shall be able to see on the dashboard when the users are creating  a service.
+1.7.2.3. The admin shall see on the dashboard when the users are creating  a service.
 
-1.7.2.4. The admin shall be able to see on the dashboard when the users are creating an event.
+1.7.2.4. The admin shall see on the dashboard when the users are creating an event.
 
-1.7.2.5. The admin shall be able to see on the dashboard every successful user login.
+1.7.2.5. The admin shall see on the dashboard every successful user login.
 
-1.7.2.6. The admin shall be able to see on the dashboard every unsuccessful user login.
+1.7.2.6. The admin shall see on the dashboard every unsuccessful user login.
 
-1.7.2.7. The admin shall be able to see on the dashboard the count of registered users within last 24 hours, last week, last month, and all time.
+1.7.2.7. The admin shall see on the dashboard the count of registered users within last 24 hours, last week, last month, and all time.
 
-1.7.2.8. The admin shall be able to see on the dashboard the count of approved service joins within last 24 hours, last week, last month, and all time.
+1.7.2.8. The admin shall see on the dashboard the count of approved service joins within last 24 hours, last week, last month, and all time.
 
-1.7.2.9. The admin shall be able to see on the dashboard the count of created services within last 24 hours, last week, last month, and all time.
+1.7.2.9. The admin shall see on the dashboard the count of created services within last 24 hours, last week, last month, and all time.
 
-1.7.2.10. The admin shall be able to see on the dashboard the count of service applications within last 24 hours, last week, last month, and all time.
+1.7.2.10. The admin shall see on the dashboard the count of service applications within last 24 hours, last week, last month, and all time.
+
+1.7.2.11. The admin shall see on the dashboard the trends of the activity throughout the community.
+
+1.7.2.12. The admin shall see on the dashboard the locations of services on the map.
 
 # 1.8. Flagging
 
@@ -254,15 +256,15 @@ In this section, the functional requirements are categorized by features.
 
 # 1.9. User Activity *
 
-1.9.1. The user shall be able to display the service attendance activity of the user they follow.
+1.9.1. The user shall be able to see the service attendance activity of the user they follow.
 
-1.9.2. The user shall be able to display the event attendance activity of the user they follow.
+1.9.2. The user shall be able to see the event attendance activity of the user they follow.
 
-1.9.3. The user shall be able to display the service creation activity of the user they follow.
+1.9.3. The user shall be able to see the service creation activity of the user they follow.
 
-1.9.4. The user shall be able to display the event creation activity of the user they follow.
+1.9.4. The user shall be able to see the event creation activity of the user they follow.
 
-1.9.5. The user shall be able to display the follow activity of the user they follow.
+1.9.5. The user shall be able to see the follow activity of the user they follow.
 
 # 1.10. Search *
 
