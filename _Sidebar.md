@@ -36,6 +36,8 @@
 
 [Mockups](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Mockups)
 
+[Diagrams](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Diagrams)
+
 ## 📖 Our Meeting Notes
 
 [Meetings Week 1 - 4](https://github.com/zeyneplervesarp/swe574-javagang/wiki/Meetings) 
